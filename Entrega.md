@@ -72,3 +72,13 @@ Pendiente
 Acciones — Paso 6: cómo se avisó al equipo
 Contexto- Detectamos un problema crítico en la pantalla de registro: el 60% de los nuevos usuarios abandona el sitio porque el formulario actual borra todos los datos ingresados ante el menor error de tipeo. Esto está frenando la entrada de nuevos usuarios a la plataforma. Acción- Necesitamos aplicar un parche de emergencia para corregir la validación del código y evitar que se limpien los campos. En paralelo, iniciaremos el rediseño del formulario para dividirlo en 3 pasos cortos y amigables. Deadline: El parche de emergencia en el código debe quedar implementado hoy antes de las 18:00 h. Las propuestas con el nuevo diseño en pasos se presentarán mañana viernes por la mañana. 
 
+
+Aprendizajes
+Lo que cambiaríamos: El no testear o validar el formulario con usuarios antes de lanzarlo, pudo generar que hubiera fallas críticas y de abandono en el sistema que nos enseña que para ayudar a crecer al equipo debemos combinar dos elementos: importarnos profundamente por la persona y desafiar directamente el problema 
+
+
+Reflexión sobre feedback radicalmente sincero
+Cuando se detectó el problema, entendí que el formulario no era adecuado y frustraba a nuestros usuarios. ocultar eso por miedo a ofender a alguien solo hace que sigamos perdiendo usuarios. Señalar este error de frente no es un ataque al trabajo de desarrollo ni de diseño; es cuidar nuestro producto y ayudarnos mutuamente a no repetir soluciones que no funcionan en la práctica. 
+
+
+
